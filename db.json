@@ -3,7 +3,7 @@
     {
       "id": "1",
       "name": "Iphone 14",
-      "price": 20000000,
+      "price": 35000000, 
       "image": "img/iphone.jpg",
       "category": "điện thoại",
       "hot": true,
